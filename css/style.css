@@ -752,3 +752,20 @@ p1 {
 
   .typewriter { border-color: transparent; }
 }
+
+#language-toggle {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin: 0 0 0.5rem auto;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid #72c2ff;
+  border-radius: 1rem;
+  color: #bff;
+  background: #101b32;
+  font: inherit;
+}
+#language-toggle:hover, #language-toggle:focus-visible {
+  color: white;
+  border-color: #00ffb3;
+}

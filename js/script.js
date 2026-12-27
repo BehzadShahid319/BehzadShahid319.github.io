@@ -79,3 +79,46 @@ document.querySelectorAll(".sidebar a").forEach(link => {
         }
     });
 });
+
+const languageToggle = document.getElementById('language-toggle');
+const translations = [];
+const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const english = node.data;
+    const key = english.trim().replace(/\s+/g, ' ');
+    if (Object.hasOwn(chineseText, key)) {
+        const chinese = english.replace(english.trim(), chineseText[key]);
+        translations.push(useChinese => { node.data = useChinese ? chinese : english; });
+    }
+}
+
+for (const attribute of ['alt', 'title', 'aria-label']) {
+    document.querySelectorAll('[' + attribute + ']').forEach(element => {
+        const english = element.getAttribute(attribute);
+        const chinese = english.startsWith('Play ') ? '播放 ' + english.slice(5) : chineseText[english];
+        if (chinese) translations.push(useChinese => element.setAttribute(attribute, useChinese ? chinese : english));
+    });
+}
+
+function setLanguage(language) {
+    const useChinese = language === 'zh-Hans';
+    document.documentElement.lang = language;
+    translations.forEach(apply => apply(useChinese));
+    document.querySelectorAll('.carousel-card iframe').forEach(player => {
+        const name = player.title.replace(/^(Play |播放 )/, '');
+        player.title = (useChinese ? '播放 ' : 'Play ') + name;
+    });
+    languageToggle.lang = useChinese ? 'en' : 'zh-Hans';
+    languageToggle.textContent = useChinese ? 'English' : '简体中文';
+}
+
+try {
+    if (localStorage.getItem('resume-language') === 'zh-Hans') setLanguage('zh-Hans');
+} catch { /* Storage may be unavailable in private browsing. */ }
+
+languageToggle.addEventListener('click', () => {
+    const language = document.documentElement.lang === 'en' ? 'zh-Hans' : 'en';
+    setLanguage(language);
+    try { localStorage.setItem('resume-language', language); } catch { /* Session-only choice. */ }
+});
