@@ -461,7 +461,7 @@ p1 {
   }
 
   .hamburger img{
-    max-width: 10%;
+    width: 30px;
     height: auto;
     border-radius: 50%;
     float: left;
