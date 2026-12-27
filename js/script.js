@@ -1,62 +1,70 @@
-// GSAP Animations
-// gsap.from("#header h1", { opacity: 0, y: -50, duration: 0.5 });
-// gsap.from(".subtitle", { opacity: 0, y: 50, duration: 0.5, delay: 0.5 });
-// gsap.from(".content", { opacity: 0, scale: 0.9, duration: 0.5, delay: 0.5 });
+const portfolio = document.querySelector('#portfolio .carousel-container');
 
-function scrollCarousel(direction) {
-    const container = document.querySelector('.carousel-container');
-    const scrollAmount = 320;  // Scroll amount per click (can be adjusted)
-    
-    // Scroll the container left or right based on the direction (-1 for left, 1 for right)
-    container.scrollBy({
-        left: direction * scrollAmount,
-        behavior: 'smooth'
+portfolio.addEventListener('wheel', (event) => {
+    if (event.ctrlKey || portfolio.scrollWidth <= portfolio.clientWidth) return;
+
+    event.preventDefault();
+    const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? portfolio.clientWidth : 1;
+
+    // Let small wheel movements accumulate without snapping back between ticks.
+    portfolio.style.scrollSnapType = 'none';
+    portfolio.scrollBy({ left: delta * unit, behavior: 'instant' });
+}, { passive: false });
+
+// Restore the original snap behavior for touch and scrollbar interaction.
+portfolio.addEventListener('pointerdown', (event) => {
+    if (event.pointerType === 'touch' || event.target === portfolio) {
+        portfolio.style.removeProperty('scroll-snap-type');
+    }
+});
+
+// Load only the video the visitor chooses.
+portfolio.addEventListener('click', (event) => {
+    const preview = event.target.closest('.video-preview');
+    if (!preview || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const player = document.createElement('iframe');
+    const url = new URL(preview.href);
+    url.searchParams.set('autoplay', '1');
+    player.title = preview.getAttribute('aria-label');
+    player.allow = 'autoplay; fullscreen';
+    player.src = url.href;
+    preview.replaceWith(player);
+    player.focus({ preventScroll: true });
+});
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const backToTopButton = document.getElementById('backToTop');
+function updateBackToTop() {
+    backToTopButton.style.display = window.scrollY > 350 ? 'block' : 'none';
+}
+window.addEventListener('scroll', updateBackToTop, { passive: true });
+updateBackToTop();
+backToTopButton.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+});
+
+// Stagger visible cards on arrival and reveal later sections once on scroll.
+if (!reducedMotion.matches && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            observer.unobserve(entry.target);
+            entry.target.classList.add('reveal');
+        }
+    }, { rootMargin: '0px 0px 60px' });
+    const sections = Array.from(document.querySelectorAll('.content > div'));
+    const bounds = sections.map(section => section.getBoundingClientRect());
+    sections.forEach((section, index) => {
+        if (bounds[index].top >= window.innerHeight) {
+            observer.observe(section);
+        } else if (bounds[index].bottom > 0 && window.scrollY === 0) {
+            section.style.setProperty('--intro-delay', Math.min(90 * (index + 1), 360) + 'ms');
+            section.classList.add('intro-card');
+        }
     });
 }
-//Back to Top Button
-// Get the button
-const backToTopButton = document.getElementById("backToTop");
-
-// Show or hide the button based on scroll
-window.onscroll = function() {
-    if (document.documentElement.scrollTop > 350) {
-        backToTopButton.style.display = "block";
-    } 
-    else {
-        backToTopButton.style.display = "none";
-    }
-};
-
-// Scroll back to the top smoothly when the button is clicked
-backToTopButton.addEventListener("click", function() {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
-
-// Animate when in view 
-function sleep(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-  }
-  
-  const observer = new IntersectionObserver(async (entries) => {
-      for (const entry of entries) {
-          if (entry.isIntersecting) {
-              await sleep(150); // Wait for 200ms
-              entry.target.classList.add('show-glass');
-          }
-          // Uncomment if you want to remove the class when not intersecting
-        //   else {
-        //       entry.target.classList.remove('show-glass');
-        //   }
-      }
-  });
-
-const hiddenElements = document.querySelectorAll('.hidden-glass');
-hiddenElements.forEach((element)=>{
-    observer.observe(element);
-});
 
 //Hamburger Menu
 function toggleSidebar() {

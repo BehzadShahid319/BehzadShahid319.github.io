@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muhammad Behzad Shahid</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@400&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400&display=swap"
         rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="stylesheet" href="css/style.css">
     <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -40,8 +40,8 @@
         <button class="hamburger" onclick="toggleSidebar()">
             <img class="icon glass-section-small" width="30" height="30" src="assets/menu.svg" alt="Menu">
         </button>
-        <nav id="sidebar" class="sidebar glass-section hidden-glass">
-            <ul class="hidden-glass">
+        <nav id="sidebar" class="sidebar glass-section">
+            <ul>
                 <li class="glass-section-small"><a href="#header">Personal Info</a></li>
                 <li class="glass-section-small"><a href="#contact">Contact</a></li>
                 <li class="glass-section-small"><a href="#links">Links</a></li>
@@ -53,7 +53,7 @@
             </ul>
         </nav>
         <!-- Header Section -->
-        <div id="header" class="text-center glass-section hidden-glass">
+        <div id="header" class="text-center glass-section">
             <h1 class="typewriter">Muhammad Behzad Shahid</h1>
             <p class="subtitle">Unity Game Developer | Unity Generalist | C# Programmer</p>
         </div>
@@ -63,7 +63,7 @@
         <!-- Content Section -->
         <div class="content">
             <!-- About Me -->
-            <div class="section glass-section hidden-glass">
+            <div class="section glass-section">
                 <h2>|About Me</h2>
                 <p>
                     Innovative and passionate game developer with extensive expertise in Unity for 2D, 3D, and VR game development across platforms
@@ -73,7 +73,7 @@
                 </p>
             </div>
             
-            <div id="contact" class="section glass-section hidden-glass">
+            <div id="contact" class="section glass-section">
                 <div class="info">
                     <h2>|Contact</h2>
                         <p><strong class="info-strong">Email:</strong> <a class="subtitle" href="mailto:behzadshahid95@gmail.com">behzadshahid95@gmail.com</a></p>
@@ -83,35 +83,35 @@
                         <p><strong class="info-strong">Discord:</strong> blackmamba319</p>
                     </div>
             </div>
-            <div id="links" class="glass-section-small text-center hidden-glass">
-                <a class="tech-icons-link hidden-glass" href="https://www.linkedin.com/in/behzad-shahid-8aa027189/" title="LinkedIn" target="_blank">
+            <div id="links" class="glass-section-small text-center">
+                <a class="tech-icons-link" href="https://www.linkedin.com/in/behzad-shahid-8aa027189/" title="LinkedIn" target="_blank">
                     <i class="fa-brands fa-linkedin" title="LinkedIn"></i>
                 </a>
-                <a class="tech-icons-link hidden-glass" href="https://github.com/BehzadShahid319" title="Github" target="_blank">
+                <a class="tech-icons-link" href="https://github.com/BehzadShahid319" title="Github" target="_blank">
                     <i class="fab fa-github" title="GitHub"></i>
                 </a>
-                <a class="tech-icons-link hidden-glass" href="https://www.youtube.com/playlist?list=PLANlzImmCgkovuYHYcG_2rV364DMrpiaK" title="Visit Portfolio" target="_blank">
+                <a class="tech-icons-link" href="https://www.youtube.com/playlist?list=PLANlzImmCgkovuYHYcG_2rV364DMrpiaK" title="Visit Portfolio" target="_blank">
                     <i class="fa-brands fa-youtube" title="Youtube"></i>
                 </a>
-                <a class="tech-icons-link hidden-glass" href="https://discord.com/users/blackmamba319" title="Visit Portfolio" target="_blank">
+                <a class="tech-icons-link" href="https://discord.com/users/blackmamba319" title="Visit Portfolio" target="_blank">
                     <i class="fa-brands fa-discord" title="Discord"></i>
                 </a>
-                <a class="tech-icons-link hidden-glass" href="https://play.google.com/store/apps/dev?id=5257456551902737806" title="Visit Portfolio" target="_blank">
+                <a class="tech-icons-link" href="https://play.google.com/store/apps/dev?id=5257456551902737806" title="Visit Portfolio" target="_blank">
                     <i class="fa-brands fa-google-play" title="Google Play Store"></i>
                 </a>
             </div>
             <!-- Work Experience -->
-            <div id="work-exp" class="section glass-section hidden-glass">
+            <div id="work-exp" class="section glass-section">
                 <h2>|Work Experience</h2>
                 <ul class="experience-list">
-                    <li class="hidden-glass"><strong>Freelance Developer</strong> - Independent<br>Remote<br>09/2024 - Present
+                    <li><strong>Freelance Developer</strong> - Independent<br>Remote<br>09/2024 - Present
                         <div class="tech-icons-exp">
-                            <i class="fa-brands fa-unity hidden-glass" title="Unity"></i>
-                            <i class="fa-brands fa-steam hidden-glass" title="Steam"></i>
-                            <i class="fa-solid fa-vr-cardboard hidden-glass" title="Meta Quest"></i>
-                            <i class="fa-brands fa-google-play hidden-glass" title="Google Play"></i>
-                            <i class="fa-brands fa-app-store-ios hidden-glass" title="Apple App Store"></i>
-                            <i class="fa-brands fa-android hidden-glass" title="Android"></i>
+                            <i class="fa-brands fa-unity" title="Unity"></i>
+                            <i class="fa-brands fa-steam" title="Steam"></i>
+                            <i class="fa-solid fa-vr-cardboard" title="Meta Quest"></i>
+                            <i class="fa-brands fa-google-play" title="Google Play"></i>
+                            <i class="fa-brands fa-app-store-ios" title="Apple App Store"></i>
+                            <i class="fa-brands fa-android" title="Android"></i>
                         </div>
                         <div class="details">
                             <p1>> Developed multiple mobile games covering multiple genres including casual, hypercasual, puzzle and racing.</p1>
@@ -123,13 +123,13 @@
                             <p1>> Worked on websites as front end developer.</p1>
                         </div>
                     </li>
-                    <li class="hidden-glass"><strong>Team Lead</strong> -  <a class="text-light" href="https://www.linkedin.com/company/cheetah-agency/" target="_blank" > Cheetah Agency <i class="fas fa-link fa-xs"></i></a><br>Remote<br>11/2023 - 08/2024
+                    <li><strong>Team Lead</strong> -  <a class="text-light" href="https://www.linkedin.com/company/cheetah-agency/" target="_blank" > Cheetah Agency <i class="fas fa-link fa-xs"></i></a><br>Remote<br>11/2023 - 08/2024
                         <div class="tech-icons-exp">
-                            <i class="fa-brands fa-unity hidden-glass" title="Unity"></i>
-                            <i class="fa-brands fa-steam hidden-glass" title="Steam"></i>
-                            <i class="fa-brands fa-google-play hidden-glass" title="Google Play"></i>
-                            <i class="fa-brands fa-app-store-ios hidden-glass" title="Apple App Store"></i>
-                            <i class="fa-brands fa-android hidden-glass" title="Android"></i>
+                            <i class="fa-brands fa-unity" title="Unity"></i>
+                            <i class="fa-brands fa-steam" title="Steam"></i>
+                            <i class="fa-brands fa-google-play" title="Google Play"></i>
+                            <i class="fa-brands fa-app-store-ios" title="Apple App Store"></i>
+                            <i class="fa-brands fa-android" title="Android"></i>
                         </div>
                         <div class="details">
                             <p1>> Lead a team of developers and designers to deliver multiple projects.</p1>
@@ -143,11 +143,11 @@
                             <p1>> Contributed in development, code optimisation, game performance optimisation and conducted code reviews.</p1>
                         </div>
                     </li>
-                    <li class="hidden-glass"><strong>Research Associate</strong> - <a href="https://www.linkedin.com/school/lahore-university-of-management-sciences/" class="text-light" target="_blank">Lahore University of Management Sciences <i class="fas fa-link fa-xs"></i></a><br>Lahore, PK<br>09/2023 - 03/2024
+                    <li><strong>Research Associate</strong> - <a href="https://www.linkedin.com/school/lahore-university-of-management-sciences/" class="text-light" target="_blank">Lahore University of Management Sciences <i class="fas fa-link fa-xs"></i></a><br>Lahore, PK<br>09/2023 - 03/2024
                         <div class="tech-icons-exp">
-                            <i class="fa-brands fa-unity hidden-glass" title="Unity"></i>
-                            <i class="fa-brands fa-steam hidden-glass" title="Steam"></i>
-                            <i class="fa-solid fa-vr-cardboard hidden-glass" title="Meta Quest"></i>
+                            <i class="fa-brands fa-unity" title="Unity"></i>
+                            <i class="fa-brands fa-steam" title="Steam"></i>
+                            <i class="fa-solid fa-vr-cardboard" title="Meta Quest"></i>
                         </div>
                         <div class="details">
                             <p1>> Contributed in a team of developres and designers to work on VR Projects.</p1>
@@ -161,14 +161,14 @@
                             <p1>> Optimised performance for Meta Quest apps.</p1>
                         </div>
                     </li>
-                    <li class="hidden-glass"><strong>Unity Game Developer</strong> - <a href="https://www.linkedin.com/company/fog-revolution/" class="text-light" target="_blank"> Fog Technologies <i class="fas fa-link fa-xs"></i></a> <br>Lahore, PK<br>03/2022 - 01/2023
+                    <li><strong>Unity Game Developer</strong> - <a href="https://www.linkedin.com/company/fog-revolution/" class="text-light" target="_blank"> Fog Technologies <i class="fas fa-link fa-xs"></i></a> <br>Lahore, PK<br>03/2022 - 01/2023
                         <div class="tech-icons-exp">
-                            <i class="fa-brands fa-unity hidden-glass" title="Unity"></i>
-                            <i class="fa-brands fa-steam hidden-glass" title="Steam"></i>
-                            <i class="fa-solid fa-vr-cardboard hidden-glass" title="Meta Quest"></i>
-                            <i class="fa-brands fa-google-play hidden-glass" title="Google Play"></i>
-                            <i class="fa-brands fa-android hidden-glass" title="Android"></i>
-                            <i class="fa-solid fa-store hidden-glass" title="Monetization"></i>
+                            <i class="fa-brands fa-unity" title="Unity"></i>
+                            <i class="fa-brands fa-steam" title="Steam"></i>
+                            <i class="fa-solid fa-vr-cardboard" title="Meta Quest"></i>
+                            <i class="fa-brands fa-google-play" title="Google Play"></i>
+                            <i class="fa-brands fa-android" title="Android"></i>
+                            <i class="fa-solid fa-store" title="Monetization"></i>
                         </div>
                         <div class="details">
                             <p1>> Developed a VR Zombie Survival game having multiple modes for Meta Quest and SteamVR platforms.</p1>
@@ -178,12 +178,12 @@
                             <p1>> Setup monetization features using ads and in-app purchases.</p1>
                         </div>
                     </li>
-                    <li class="hidden-glass"><strong>Unity Game Developer</strong> - Pagie Portal<br>Lahore, PK<br>01/2021 - 01/2022
+                    <li><strong>Unity Game Developer</strong> - Pagie Portal<br>Lahore, PK<br>01/2021 - 01/2022
                         <div class="tech-icons-exp">
-                            <i class="fa-brands fa-unity hidden-glass" title="Unity"></i>
-                            <i class="fa-brands fa-google-play hidden-glass" title="Google Play"></i>
-                            <i class="fa-brands fa-android hidden-glass" title="Android"></i>
-                            <i class="fa-solid fa-store hidden-glass" title="Monetization"></i>
+                            <i class="fa-brands fa-unity" title="Unity"></i>
+                            <i class="fa-brands fa-google-play" title="Google Play"></i>
+                            <i class="fa-brands fa-android" title="Android"></i>
+                            <i class="fa-solid fa-store" title="Monetization"></i>
                         </div>
                         <div class="details">
                             <p1>> Worked on an arcade kart racing game designed for consoles.</p1>
@@ -197,12 +197,14 @@
             </div>
 
             <!-- Portfolio -->
-            <div id="portfolio" class="section glass-section hidden-glass">
+            <div id="portfolio" class="section glass-section">
                 <h2>|Portfolio</h2>
-                <div class="carousel-container hidden-glass">
+                <div class="carousel-container">
                     <!-- Card 1 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/tI1Agz2KrCU?si=Nzl0QBb0RAt-sOhn" title="Survival Shot" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/tI1Agz2KrCU?si=Nzl0QBb0RAt-sOhn" aria-label="Play Survival Shot">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/tI1Agz2KrCU/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-solid fa-vr-cardboard" title="Meta Quest"></i>
@@ -215,7 +217,9 @@
                     </div>
                     <!-- Card 2 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/WdEmKABnYVU?si=tr9OIW30dHwVl8SM" title="VR Turtle Island" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/WdEmKABnYVU?si=tr9OIW30dHwVl8SM" aria-label="Play VR Turtle Island">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/WdEmKABnYVU/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-solid fa-vr-cardboard" title="Meta Quest"></i>
@@ -227,7 +231,9 @@
                     </div>
                     <!-- Card 3 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/LW0moVtQsyo?si=Cq8TV3HTFjluJDlv" title="Survival Forest 2" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/LW0moVtQsyo?si=Cq8TV3HTFjluJDlv" aria-label="Play Survival Forest 2">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/LW0moVtQsyo/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-brands fa-google-play" title="Google Play"></i>
@@ -240,7 +246,9 @@
                     </div>
                     <!-- Card 4 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/yr35_0856FA?si=7xmkqJY1bSbr1x-W" title="Scary Doctor Horror House" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/yr35_0856FA?si=7xmkqJY1bSbr1x-W" aria-label="Play Scary Doctor Horror House">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/yr35_0856FA/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-brands fa-google-play" title="Google Play"></i>
@@ -253,7 +261,9 @@
                     </div>
                     <!-- Card 5 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/7UCcAlWqRu0?si=mDZKzpJD8PvnfKD9" title="Forest Survival Hunting" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/7UCcAlWqRu0?si=mDZKzpJD8PvnfKD9" aria-label="Play Forest Survival Hunting">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/7UCcAlWqRu0/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-brands fa-google-play" title="Google Play"></i>
@@ -266,7 +276,9 @@
                     </div>
                     <!-- Card 5 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/VuKMJSD32t4?si=zBKDbMunRv-vQBnx" title="Arcade Driver" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/VuKMJSD32t4?si=zBKDbMunRv-vQBnx" aria-label="Play Arcade Driver">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/VuKMJSD32t4/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-brands fa-google-play" title="Google Play"></i>
@@ -279,7 +291,9 @@
                     </div>
                     <!-- Card 6 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/6B5P90CUkYg?si=CektVQ5nQVPnlalV" title="Ariadne" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/6B5P90CUkYg?si=CektVQ5nQVPnlalV" aria-label="Play Ariadne">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/6B5P90CUkYg/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <i class="fa-brands fa-unity" title="Unity"></i>
                             <i class="fa-solid fa-code"> C#</i>
@@ -291,7 +305,9 @@
                     </div>
                     <!-- Card 7 -->
                     <div class="carousel-card">
-                        <iframe src="https://www.youtube.com/embed/5mfSCQz05Bg?si=o23YFc7CY_vUxDN5" title="Aim Trainer" allowfullscreen></iframe>
+                        <a class="video-preview" href="https://www.youtube.com/embed/5mfSCQz05Bg?si=o23YFc7CY_vUxDN5" aria-label="Play Aim Trainer">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/5mfSCQz05Bg/hqdefault.jpg" alt="" width="480" height="360">
+                        </a>
                         <div class="tech-icons">
                             <img src="assets/opengl.svg" width="80" height="35" class="tech-icons" alt="OpenGL">
                         </div>
@@ -304,55 +320,55 @@
             </div>
 
             <!-- Skills -->
-            <div id="tools-tech" class="section glass-section hidden-glass">
+            <div id="tools-tech" class="section glass-section">
                 <h2>|Tools & Technologies</h2>
                 <ul class="skills-list">
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/unity.svg"
                         alt="Unity Engine" width="25" height="25" class="icon" >
                         Unity Engine
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/csharp.svg"
                         alt="C#" width="25" height="25" class="icon">
                         C# Language
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/meta.svg"
                         alt="OVR SDK" width="25" height="25" class="icon">
                         Oculus VR SDK
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/steamvr.png"
                         alt="SteamVR" width="25" height="25" class="icon">
                         SteamVR SDK
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/steamworks.svg"
                         alt="Steamworks" width="25" height="25" class="icon">
                         Steamworks SDK
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/googleadmob.svg"
                         alt="Google AdMob" width="25" height="25" class="icon">
                         Admob and Mediations
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/firebase.svg"
                         alt="Firebase" width="25" height="25" class="icon">
                         Firebase
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/playfab.png"
                         alt="PlayFab" width="25" height="25" class="icon">
                         PlayFab
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/git.svg"
                         alt="Git" width="25" height="25" class="icon">
                         Git 
                     </li>
-                    <li class="hidden-glass">
+                    <li>
                         <img src="assets/plastic-scm.svg"
                         alt="Plastic SCM" width="25" height="25" class="icon">
                         Plastic SCM
@@ -361,7 +377,7 @@
             </div>
 
             <!-- Education -->
-            <div id="education" class="section glass-section hidden-glass">
+            <div id="education" class="section glass-section">
                 <h2>|Education</h2>
                 <ul class="education-list">
                     <li><strong>Master's in Computer Science</strong><br>Beijing Institute of Technology<br>Beijing, China<br>
@@ -371,7 +387,7 @@
                 </ul>
             </div>
 
-            <div id="certs-awards" class="section glass-section hidden-glass">
+            <div id="certs-awards" class="section glass-section">
                 <h2>|Certificates and Awards</h2>
                 <ul class="education-list">
                     <li><strong><a href="https://drive.google.com/file/d/1ejw72vtekkfkTBDKLdxuheG01Z4nba_4/view" class="text-light" title="View Certificatte" target="_blank" >e-Series Application Track - Universal Robots <i class="fas fa-link fa-xs"></i></a></strong><br>
@@ -412,7 +428,7 @@
             </div>
 
             <!-- Interest and Hobbies -->
-            <div class="section glass-section hidden-glass">
+            <div class="section glass-section">
                 <h2>|Hobbies and Interests</h2>
                 <ul class="skills-list text-center">
                     <li>Tennis | Football | Gaming | Computer Graphics</li>
@@ -421,13 +437,11 @@
         </div>
 
         <!-- Footer -->
-        <div class="footer text-center glass-section-small hidden-glass">
+        <div class="footer text-center glass-section-small">
             <p class="mt-3">&copy; 2025 M. Behzad Shahid</p>
         </div>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script defer src="js/script.js"></script>
 </body>
 
